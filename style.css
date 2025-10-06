@@ -1,0 +1,50 @@
+/* General styles */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+  margin: 0;
+  padding: 0;
+}
+
+/* Main container */
+.container {
+  width: 90%;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 20px;
+  background-color: #ffffff;
+}
+
+/* Hobbies title */
+.container h1 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #333;
+}
+
+/* Hobby container for layout */
+.hobby-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+
+/* Each hobby box */
+.hobby-box {
+  background-color: #e8f0fe;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  width: 45%;
+  padding: 20px;
+  box-shadow: 2px 2px 5px rgba(0,0,0,0.1);
+}
+
+.hobby-box h2 {
+  margin-top: 0;
+  color: #0073e6;
+}
+
+.hobby-box p {
+  color: #333;
+}
